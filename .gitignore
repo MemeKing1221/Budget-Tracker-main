@@ -1,0 +1,18 @@
+# Compiled Object and Binary files
+*.obj
+*.o
+*.pdb
+*.exe
+*.out
+*.dll
+
+# CMake build directories
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+
+# OS and Editor clutter
+desktop.ini
+Thumbs.db
+.DS_Store
